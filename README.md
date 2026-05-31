@@ -24,8 +24,8 @@ This tool is built with Streamlit for a user-friendly web interface and Plotly f
 1. **Clone the Repository:**
 
 ```
-git clone https://github.com/Divyansh0108/DataAnalysisToolkit.git
-   cd comprehensive-data-analysis-toolkit
+git clone https://github.com/AkshatM1607/DataAnalysisToolkit.git
+   cd DataAnalysisToolkit
 ```
 
 2. **Install Dependencies: Create a virtual environment and install the required packages:**
@@ -51,19 +51,14 @@ streamlit run app.py
 **Visualize your data:** The toolkit generates interactive plots to help you gain insights into your data.
 
 **Download your modified data:** After preprocessing and transforming your data, you can download the cleaned, feature-engineered, and sampled datasets for further analysis or model training.
-Contributing
-## Authors
+## Contributing
 
-- [@divyansh0108](https://www.github.com/divyansh0108)
+Contributions are welcome! If you find any issues or have suggestions for improvements, please feel free to create a new issue or submit a pull request.
 
 ## Troubleshooting
 
 If you encounter any issues, ensure that all dependencies are correctly installed and check the logs for error messages.
-For more help, please open an issue on my GitHub repository or contact me at divyanshpandey0108@gmail.com
-
-## Feedback
-
-Contributions are welcome! If you find any issues or have suggestions for improvements, please feel free to create a new issue or submit a pull request.
+For more help, please open an issue on the GitHub repository.
 
 ## License
 
