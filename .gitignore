@@ -1,3 +1,8 @@
+# AI Analytics Platform
+.env
+vector_store/
+*.chromadb
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
