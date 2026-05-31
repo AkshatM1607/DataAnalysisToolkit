@@ -3,6 +3,10 @@
 
 Welcome to the Comprehensive Data Analysis Toolkit! This repository provides an all-in-one solution for Exploratory Data Analysis (EDA), Data Cleaning, Feature Engineering, Data Transformation, Model Building, and more. The toolkit is designed to simplify the data analysis process and make it accessible for data enthusiasts, data scientists, and machine learning practitioners.
 
+## 🚀 Live Demo
+
+Try the live version here: [DataAnalysisToolkit - Streamlit App](https://dataanalysistoolkit-datbhnapp2mmanycj2vf9nn.streamlit.app/)
+
 ## Features
 
 - **Data Cleaning**: Handle missing values, remove duplicates, and convert data types with ease.
